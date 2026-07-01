@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6e0095/v1
+canonical_location: https://kanripo.org/bkk/KR6e0095/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 華嚴經關脈義記
+  identifiers:
+    alt_id:
+    - T45n1879a
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T45/T45n1879a.xml
+    old_id: T45n1879a
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0095_000.yaml, hash: 'sha256:d6862e7607f0109b01d591bedd5b24534a622f5dd25c632144ece76613ef73d2'}
+  - {seq: 1, filename: KR6e0095_001.yaml, hash: 'sha256:c5fbb913735c37aae400df71e6cd2cdd7bcb1aeb8179ce7a195dd5deb1cabece'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6e0095_001.markers.yaml, hash: 'sha256:4322c941972631e0b0ce33addc190e9c169051e1e9d9f663af6304797bb50626'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6e0095_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4781
+  label: 花嚴經關脈義記
+  type: juan
+  level: 1
+hash: sha256:2d65b379dbf91a05e5a4796f0d6e0e40743a567fecbeab20710ae57dfe6e1860
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: T

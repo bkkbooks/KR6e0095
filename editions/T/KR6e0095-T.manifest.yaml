@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6e0095/T/v1
+canonical_location: https://kanripo.org/bkk/KR6e0095/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 華嚴經關脈義記
+  identifiers:
+    krp: KR6e0095
+    cbeta: T45n1879a
+    cbeta_old_id: T45n1879a
+    authorityid: CA0001367a
+    json_key: T1879a
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T45/T45n1879a.xml
+    old_id: T45n1879a
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0095_000-T.yaml, hash: 'sha256:d6862e7607f0109b01d591bedd5b24534a622f5dd25c632144ece76613ef73d2'}
+  - {seq: 1, filename: KR6e0095_001-T.yaml, hash: 'sha256:589f0641223843fb8b01c420797334834f0b567f2604a862e1463cfd744ff10f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6e0095_000-T.markers.yaml, hash: 'sha256:27234e97e584bece6b91ded1160fb69993c749693fdf754d1f4cf369852e7a98'}
+  - {seq: 1, role: markers, filename: assets/KR6e0095_001-T.markers.yaml, hash: 'sha256:5f3c35865b9b549b7e44b295a5bbecfed694ba21064ce026625fc01fad2a4fb7'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6e0095_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4781
+  label: 花嚴經關脈義記
+  type: juan
+  level: 1
+hash: sha256:dc362f3b7189f12400418c38917acc9d61688acb10ce56830beeb1bf448b146b
