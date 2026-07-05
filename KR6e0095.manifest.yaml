@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6e0095_000.yaml, hash: 'sha256:d6862e7607f0109b01d591bedd5b24534a622f5dd25c632144ece76613ef73d2'}
-  - {seq: 1, filename: KR6e0095_001.yaml, hash: 'sha256:c5fbb913735c37aae400df71e6cd2cdd7bcb1aeb8179ce7a195dd5deb1cabece'}
+  - {seq: 1, filename: KR6e0095_001.yaml, hash: 'sha256:589f0641223843fb8b01c420797334834f0b567f2604a862e1463cfd744ff10f'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6e0095_001.markers.yaml, hash: 'sha256:4322c941972631e0b0ce33addc190e9c169051e1e9d9f663af6304797bb50626'}
+  - {seq: 0, role: markers, filename: assets/KR6e0095_000.markers.yaml, hash: 'sha256:554b550d23a1ada4ff641a995e5c59242c3a636f170a97bdc5e61446a7730944'}
+  - {seq: 1, role: markers, filename: assets/KR6e0095_001.markers.yaml, hash: 'sha256:70b17220e35418cbb1f9d0bb945f3a9f5e73683ddd3c19e609895a9b36ee1cf2'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,9 +32,6 @@ table_of_contents:
   label: 花嚴經關脈義記
   type: juan
   level: 1
-hash: sha256:2d65b379dbf91a05e5a4796f0d6e0e40743a567fecbeab20710ae57dfe6e1860
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:86d82a7b216c3d498282fc7d1f73ab7e1c89c6e07bb198d232dab6b44b1a4afc
 editions:
 - short: T
