@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6e0095/v1
 canonical_location: https://kanripo.org/bkk/KR6e0095/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 華嚴經關脈義記
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6e0095_000.yaml, hash: 'sha256:d6862e7607f0109b01d591bedd5b24534a622f5dd25c632144ece76613ef73d2'}
-  - {seq: 1, filename: KR6e0095_001.yaml, hash: 'sha256:589f0641223843fb8b01c420797334834f0b567f2604a862e1463cfd744ff10f'}
+  - {seq: 1, filename: KR6e0095_001.yaml, hash: 'sha256:aa27d22ca8181b232f7461c51f9915772c3218c7ea2ed6941c06a6a5a64828e9'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6e0095_000.markers.yaml, hash: 'sha256:554b550d23a1ada4ff641a995e5c59242c3a636f170a97bdc5e61446a7730944'}
-  - {seq: 1, role: markers, filename: assets/KR6e0095_001.markers.yaml, hash: 'sha256:70b17220e35418cbb1f9d0bb945f3a9f5e73683ddd3c19e609895a9b36ee1cf2'}
+  - {seq: 1, role: markers, filename: assets/KR6e0095_001.markers.yaml, hash: 'sha256:10149a978d06537b295837ffb5978c9356f82d59adf4931c33368e6fb590a409'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,6 +32,9 @@ table_of_contents:
   label: 花嚴經關脈義記
   type: juan
   level: 1
-hash: sha256:86d82a7b216c3d498282fc7d1f73ab7e1c89c6e07bb198d232dab6b44b1a4afc
+hash: sha256:8e0ca42755ca33e81889fe745340bdeac74410d4e5b3c89fe00a017418065b19
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
